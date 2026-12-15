@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitMaker — Transform Your Body</title>
+  <meta name="description" content="FitMaker is an online fitness platform with personalized workout plans, expert coaching and a supportive community.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="FitMaker — home">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__text"><strong>FitMaker</strong><small>Transform Your Body</small></span>
+      </a>
+      <button class="search" type="button" aria-label="Search"><img src="img/icon-search.svg" alt="" width="25" height="25"></button>
+      <input class="burger-input" type="checkbox" id="burger" aria-label="Open menu">
+      <label class="burger" for="burger" aria-hidden="true"><span></span></label>
+      <div class="header__menu">
+        <nav aria-label="Main">
+          <ul class="nav">
+            <li><a class="is-active" href="#top">Home</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#coaching">Coaching</a></li>
+            <li><a href="#plans">Membership</a></li>
+            <li><a href="#contact">About Us</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <a class="btn btn--ghost btn--sm" href="#join">Login</a>
+          <a class="btn btn--pink btn--sm" href="#join">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>Achieve Your <span>Fitness Goals</span> With FitMaker</h1>
+          <p>“Join the Fitmaker community and transform your fitness journey. Our expert coaches and personalized programs are designed to help you achieve your goals and exceed your expectations. Ready to make a change?”</p>
+          <div class="hero__actions">
+            <a class="btn btn--pink" href="#join">Start Your Journey</a>
+            <a class="btn btn--outline" href="#programs">Explore Programs</a>
+          </div>
+        </div>
+        <div class="hero__art">
+          <span class="hero__glow" aria-hidden="true"></span>
+          <img class="hero__man" src="img/hero-man.webp" alt="Muscular trainer holding a dumbbell" width="700" height="854">
+          <span class="dot dot--top" aria-hidden="true"></span>
+          <span class="dot dot--bottom" aria-hidden="true"></span>
+          <p class="badge badge--reviews"><strong>+ 1300</strong>Positive Reviews</p>
+          <p class="badge badge--coaches"><strong>+ 80</strong>Coaches</p>
+          <p class="badge badge--trainers"><strong>+ 1500</strong>Trainers</p>
+          <p class="badge badge--videos"><strong>+ 1000</strong>Workout Videos</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts" aria-label="FitMaker in numbers">
+      <ul class="container facts__list">
+        <li><strong>96% Client Satisfaction</strong><span>Our members love their results and experience</span></li>
+        <li><strong>+5 years of Experience</strong><span>Trust in our proven track record of transforming</span></li>
+        <li><strong>+800 Active Members</strong><span>Join our thriving fitness community</span></li>
+        <li><strong>24/7 Support Available</strong><span>Expert assistance whenever you need it</span></li>
+      </ul>
+    </section>
+
+    <section class="section" id="programs">
+      <div class="container">
+        <header class="section__head">
+          <h2>Our Services</h2>
+          <p>At this part you can easily access all of our services. Take a look at them and choose whichever you want.</p>
+        </header>
+        <ul class="services">
+          <li class="photo-card"><img src="img/service-1.webp" alt="Losing weight: click to join our losing weight plans" width="620" height="620" loading="lazy"><a class="more" href="#plans">Learn More</a></li>
+          <li class="photo-card"><img src="img/service-2.webp" alt="Building muscle: click to join our building muscle plans" width="620" height="620" loading="lazy"><a class="more" href="#plans">Learn More</a></li>
+          <li class="photo-card"><img src="img/service-3.webp" alt="Training in home: click to see our ultimate home plans" width="620" height="620" loading="lazy"><a class="more" href="#plans">Learn More</a></li>
+          <li class="photo-card"><img src="img/service-4.webp" alt="Gym plan: click, enter your details, get your plan" width="620" height="620" loading="lazy"><a class="more" href="#plans">Learn More</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="plans">
+      <div class="container">
+        <header class="section__head">
+          <h2>Our Plans</h2>
+          <p>Select the plan that suits your fitness goals and let our expert coaches guide you every step of the way.</p>
+          <div class="toggle" role="group" aria-label="Billing period">
+            <button type="button" class="is-on" aria-pressed="true">Monthly</button>
+            <button type="button" aria-pressed="false">Annually</button>
+          </div>
+        </header>
+        <div class="plans">
+          <article class="plan">
+            <p class="plan__kind">Package</p>
+            <h3>Pro Plan</h3>
+            <h4>Description</h4>
+            <p>Our Pro Plan offers advanced workouts and personalized nutrition coaching to help you reach your goals faster. Sign up right now!</p>
+            <h4>Features</h4>
+            <ul>
+              <li>Access to all of our exercise videos</li>
+              <li>Progress tracking</li>
+              <li>Supportive online community</li>
+              <li>Advanced, personalized workout plans</li>
+              <li>Comprehensive nutrition coaching</li>
+              <li>Access to advanced workout programs</li>
+              <li>Body composition analysis</li>
+            </ul>
+            <p class="plan__price">99$/USDT</p>
+            <a class="btn btn--red btn--block" href="#join">Choose This Plan</a>
+          </article>
+          <article class="plan plan--featured">
+            <p class="plan__kind">Package</p>
+            <h3>Custom Plan</h3>
+            <h4>Description</h4>
+            <p>Experience a fully tailored fitness experience with our Custom Plan. Work one-on-one with a dedicated trainer to achieve your goals.</p>
+            <h4>Features</h4>
+            <ul>
+              <li>Access to all of our exercise videos</li>
+              <li>Progress tracking</li>
+              <li>Supportive online community</li>
+              <li>Fully customized workout and nutrition plan</li>
+              <li>Weekly check-ins with your trainer</li>
+              <li>Access to all platform features</li>
+              <li>Exclusive gear discounts</li>
+            </ul>
+            <p class="plan__price">149$/USDT</p>
+            <a class="btn btn--pink btn--block" href="#join">Choose This Plan</a>
+          </article>
+          <article class="plan">
+            <p class="plan__kind">Package</p>
+            <h3>Beginner Plan</h3>
+            <h4>Description</h4>
+            <p>Start your fitness journey with our Beginner Plan. Build a strong foundation with basic workouts and essential nutrition guidance.</p>
+            <h4>Features</h4>
+            <ul>
+              <li>Access to all of our exercise videos</li>
+              <li>Progress tracking</li>
+              <li>Supportive online community</li>
+              <li>Personalized workout plans</li>
+              <li>Basic nutrition guidance</li>
+              <li>Access to group fitness classes</li>
+            </ul>
+            <p class="plan__price">49$/USDT</p>
+            <a class="btn btn--red btn--block" href="#join">Choose This Plan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__bar">
+          <h2>Our Fitness Tools</h2>
+          <div class="controls" data-target="tools">
+            <div class="controls__btns">
+              <button type="button" class="round" aria-label="Previous tools" data-dir="-1"><img class="flip" src="img/icon-arrow.svg" alt="" width="20" height="20"></button>
+              <button type="button" class="round" aria-label="Next tools" data-dir="1"><img src="img/icon-arrow.svg" alt="" width="20" height="20"></button>
+            </div>
+            <div class="bars" aria-hidden="true"><i class="is-on"></i><i></i></div>
+          </div>
+        </div>
+        <p class="section__lead">Access a variety of tools to help you reach your fitness goals more effectively</p>
+        <ul class="row row--tools" id="tools">
+          <li class="photo-card"><img src="img/tool-1.webp" alt="Calorie calculator" width="560" height="509" loading="lazy"><a class="more" href="#">Learn More</a></li>
+          <li class="photo-card"><img src="img/tool-2.webp" alt="BMI calculator" width="560" height="509" loading="lazy"><a class="more" href="#">Learn More</a></li>
+          <li class="photo-card"><img src="img/tool-3.webp" alt="Macronutrient calculator" width="560" height="509" loading="lazy"><a class="more" href="#">Learn More</a></li>
+          <li class="photo-card"><img src="img/tool-4.webp" alt="Goal setting tool" width="560" height="509" loading="lazy"><a class="more" href="#">Learn More</a></li>
+          <li class="photo-card"><img src="img/tool-5.webp" alt="Macronutrient calculator" width="560" height="509" loading="lazy"><a class="more" href="#">Learn More</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <header class="section__head">
+          <h2>What Our Customers Say</h2>
+          <p>At this part you can see a few of the many positive reviews of our customers.</p>
+        </header>
+        <div class="reviews">
+          <figure class="review">
+            <img class="review__photo" src="img/review-main.webp" alt="Steven Haward" width="640" height="800" loading="lazy">
+            <div class="review__card">
+              <img class="review__quote" src="img/icon-quote.svg" alt="" width="48" height="48">
+              <figcaption><span>Steven Haward</span><strong>Our Trainer</strong></figcaption>
+              <blockquote>I’ve been using Fitmaker for the past three months, and I’m genuinely impressed. The website is easy to navigate, and everything is laid out clearly. I purchased the Premium Plan, and the personalized coaching has been a game-changer for me. My coach is incredibly supportive and always available to answer my questions. The weekly video sessions keep me motivated, and the custom meal plans have helped me stay on track with my goals. Highly recommended for anyone serious about their fitness journey!</blockquote>
+            </div>
+          </figure>
+          <ul class="review__side">
+            <li><img src="img/review-2.webp" alt="Josh Oliver" width="240" height="765" loading="lazy"><span>Josh Oliver</span></li>
+            <li><img src="img/review-3.webp" alt="Edward Hawley" width="240" height="765" loading="lazy"><span>Edward Hawley</span></li>
+          </ul>
+        </div>
+        <div class="controls controls--center">
+          <div class="controls__btns">
+            <button type="button" class="round" aria-label="Previous review"><img class="flip" src="img/icon-arrow.svg" alt="" width="20" height="20"></button>
+            <button type="button" class="round" aria-label="Next review"><img src="img/icon-arrow.svg" alt="" width="20" height="20"></button>
+          </div>
+          <div class="bars" aria-hidden="true"><i></i><i></i><i class="is-on"></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="coaching">
+      <div class="container">
+        <div class="section__bar">
+          <h2>Meet Our Trainers</h2>
+          <div class="controls" data-target="trainers">
+            <div class="controls__btns">
+              <button type="button" class="round" aria-label="Previous trainers" data-dir="-1"><img class="flip" src="img/icon-arrow.svg" alt="" width="20" height="20"></button>
+              <button type="button" class="round" aria-label="Next trainers" data-dir="1"><img src="img/icon-arrow.svg" alt="" width="20" height="20"></button>
+            </div>
+            <div class="bars" aria-hidden="true"><i></i><i></i><i class="is-on"></i><i></i><i></i></div>
+          </div>
+        </div>
+        <p class="section__lead">At this part you can see some of our trainers and they’re work.</p>
+        <ul class="row row--trainers" id="trainers">
+          <li class="trainer"><img src="img/trainer-1.webp" alt="Sam Cole, personal trainer" width="620" height="620" loading="lazy"><div><h3>Sam Cole</h3><p>Personal Trainer</p><a class="more" href="#">Learn More</a></div></li>
+          <li class="trainer"><img src="img/trainer-2.webp" alt="Michael Harris, personal trainer" width="620" height="620" loading="lazy"><div><h3>Michael Harris</h3><p>Personal Trainer</p><a class="more" href="#">Learn More</a></div></li>
+          <li class="trainer"><img src="img/trainer-3.webp" alt="John Anderson, personal trainer" width="620" height="620" loading="lazy"><div><h3>John Anderson</h3><p>Personal Trainer</p><a class="more" href="#">Learn More</a></div></li>
+          <li class="trainer"><img src="img/trainer-4.webp" alt="Tom Blake, personal trainer" width="620" height="620" loading="lazy"><div><h3>Tom Blake</h3><p>Personal Trainer</p><a class="more" href="#">Learn More</a></div></li>
+        </ul>
+        <div class="center"><a class="btn btn--ghost btn--sm btn--next" href="#">View All</a></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__bar">
+          <h2>FitMaker Blog Posts</h2>
+          <div class="controls">
+            <div class="controls__btns">
+              <button type="button" class="round" aria-label="Previous posts"><img class="flip" src="img/icon-arrow.svg" alt="" width="20" height="20"></button>
+              <button type="button" class="round" aria-label="Next posts"><img src="img/icon-arrow.svg" alt="" width="20" height="20"></button>
+            </div>
+            <div class="bars" aria-hidden="true"><i></i><i class="is-on"></i><i></i></div>
+          </div>
+        </div>
+        <p class="section__lead">Discover essential tips to maximize your workout results and reach your fitness goals faster.</p>
+        <div class="blog">
+          <article class="post post--big">
+            <img src="img/blog-1.webp" alt="Man doing a barbell exercise in the gym" width="1120" height="746" loading="lazy">
+            <div class="post__body">
+              <h3><a href="#">5 Essential Exercises for Building Muscle</a></h3>
+              <p class="meta"><span><img src="img/icon-date.svg" alt="" width="24" height="24">August 14</span><span><img src="img/icon-news.svg" alt="" width="24" height="24">Strength Training</span><a class="more" href="#">Learn More</a></p>
+            </div>
+          </article>
+          <article class="post">
+            <img src="img/blog-2.webp" alt="Bowl of a healthy meal" width="640" height="521" loading="lazy">
+            <div class="post__body">
+              <h3><a href="#">The Ultimate Guide to a Balanced Diet</a></h3>
+              <p class="meta"><span><img src="img/icon-news.svg" alt="" width="24" height="24">Nutrition</span><a class="more" href="#">Learn More</a></p>
+            </div>
+          </article>
+          <article class="post">
+            <img src="img/blog-3.webp" alt="People training on cardio machines" width="640" height="435" loading="lazy">
+            <div class="post__body">
+              <h3><a href="#">The Benefits of HIIT Training</a></h3>
+              <p class="meta"><span><img src="img/icon-news.svg" alt="" width="24" height="24">Cardio</span><a class="more" href="#">Learn More</a></p>
+            </div>
+          </article>
+          <article class="post">
+            <img src="img/blog-4.webp" alt="Dumbbells and a foam roller" width="640" height="426" loading="lazy">
+            <div class="post__body">
+              <h3><a href="#">Home Workouts for Busy People</a></h3>
+              <p class="meta"><span><img src="img/icon-news.svg" alt="" width="24" height="24">Home Workouts</span><a class="more" href="#">Learn More</a></p>
+            </div>
+          </article>
+          <article class="post">
+            <img src="img/blog-5.webp" alt="Man relaxing on a gym mat" width="640" height="426" loading="lazy">
+            <div class="post__body">
+              <h3><a href="#">How to Always Stay Motivated</a></h3>
+              <p class="meta"><span><img src="img/icon-news.svg" alt="" width="24" height="24">Motivation</span><a class="more" href="#">Learn More</a></p>
+            </div>
+          </article>
+        </div>
+        <div class="center"><a class="btn btn--ghost btn--sm btn--next" href="#">View All</a></div>
+      </div>
+    </section>
+
+    <section class="section join" id="join">
+      <div class="container join__inner">
+        <div class="join__text">
+          <h2>Join Our Fitness Community</h2>
+          <p>Sign up now to unlock exclusive access to personalized workout plans, expert coaching, and a supportive community that will help you achieve your fitness goals.</p>
+          <ul class="perks">
+            <li><h3>Personalized Workout Plans</h3><p>Customized routines that match your fitness level and goals, ensuring you achieve the best results in the most efficient way.</p></li>
+            <li><h3>Expert Coaching</h3><p>Work with certified trainers who will guide you every step of the way to ensure you’re on the right track. Sign up!</p></li>
+            <li><h3>Community Support</h3><p>Join a vibrant community of fitness enthusiasts where you can share experiences, get motivated, and stay inspired.</p></li>
+            <li><h3>Exclusive Resources</h3><p>Access premium content, including video tutorials, nutrition guides, and member-only discounts on fitness gear.</p></li>
+          </ul>
+        </div>
+        <form class="signup" action="#" method="post">
+          <div class="signup__tabs" role="tablist"><span class="is-on" role="tab" aria-selected="true">Sign Up</span><span role="tab" aria-selected="false">Login</span></div>
+          <label class="field"><span>Name</span>
+            <span class="field__box"><img src="img/icon-user.svg" alt="" width="24" height="24"><input type="text" name="name" placeholder="Enter Your Name" required autocomplete="name"></span>
+          </label>
+          <label class="field"><span>E-Mail</span>
+            <span class="field__box"><img src="img/icon-mail.svg" alt="" width="24" height="24"><input type="email" name="email" placeholder="Enter Your E-Mail" required autocomplete="email"></span>
+          </label>
+          <button class="btn btn--crimson btn--block" type="submit">Sign Up</button>
+          <p class="or"><span>Or</span></p>
+          <button class="btn btn--google btn--block" type="button"><img src="img/icon-google.svg" alt="" width="24" height="24">Sign Up With Google</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="container faq__inner">
+        <h2>FAQ</h2>
+        <div class="faq__list">
+          <details open>
+            <summary>What is FitMaker and how can it help me reach my fitness goals?</summary>
+            <p>FitMaker is an online fitness platform that offers personalized workout plans, expert coaching, and nutritional guidance. Whether you’re looking to lose weight, build muscle, or simply stay fit, our tailored programs and community support will help you achieve your fitness goals.</p>
+          </details>
+          <details>
+            <summary>How do I get started with a workout plan on FitMaker?</summary>
+            <p>Create a free account, choose the plan that fits your goals, and follow the steps to set up your profile. Your workouts will appear in your dashboard right away.</p>
+          </details>
+          <details>
+            <summary>What is included in the Custom Plan?</summary>
+            <p>The Custom Plan includes a fully customized workout and nutrition plan, weekly check-ins with your trainer, access to all platform features and exclusive gear discounts.</p>
+          </details>
+          <details>
+            <summary>Can I change my plan after signing up?</summary>
+            <p>Yes. You can upgrade or switch your plan at any time from your account settings.</p>
+          </details>
+          <details>
+            <summary>What kind of support can I expect from my trainer?</summary>
+            <p>Your trainer answers your questions, adjusts your program and keeps you motivated with regular check-ins and feedback on your progress.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div class="footer__about">
+        <a class="logo" href="#top" aria-label="FitMaker — home">
+          <span class="logo__mark" aria-hidden="true"></span>
+          <span class="logo__text"><strong>FitMaker</strong><small>Transform Your Body</small></span>
+        </a>
+        <p>Transform your body with FitMaker, your trusted partner in fitness. With over 5 years of experience, we offer expert coaching, tailored workout plans, and comprehensive nutritional guidance. Join our community and start your journey towards a healthier, stronger you. Ready to make a change?</p>
+        <ul class="social">
+          <li><a href="#" aria-label="Facebook"><img src="img/social-facebook.svg" alt="" width="32" height="32"></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="img/social-instagram.svg" alt="" width="32" height="32"></a></li>
+          <li><a href="#" aria-label="X"><img src="img/social-x.svg" alt="" width="32" height="32"></a></li>
+          <li><a href="#" aria-label="YouTube"><img src="img/social-youtube.svg" alt="" width="32" height="32"></a></li>
+        </ul>
+      </div>
+      <details class="fcol" open>
+        <summary>Company</summary>
+        <ul><li><a href="#">About us</a></li><li><a href="#programs">Our Services</a></li><li><a href="#">Careers</a></li><li><a href="#">Blog</a></li><li><a href="#">Testimonial</a></li><li><a href="#contact">Contact Us</a></li></ul>
+      </details>
+      <details class="fcol" open>
+        <summary>Resources</summary>
+        <ul><li><a href="#">Fitness tools</a></li><li><a href="#">Workout Videos</a></li><li><a href="#">Nutrition Guides</a></li><li><a href="#">FAQ</a></li><li><a href="#">Success Stories</a></li><li><a href="#plans">Membership</a></li></ul>
+      </details>
+      <details class="fcol" open>
+        <summary>Programs</summary>
+        <ul><li><a href="#">Weight Loss</a></li><li><a href="#">Building muscles</a></li><li><a href="#">Home Workout</a></li><li><a href="#">Gym Plan</a></li><li><a href="#plans">Our Plans</a></li><li><a href="#">Fitness group</a></li></ul>
+      </details>
+      <div class="fcol fcol--contact">
+        <h2>Contact Us</h2>
+        <address>
+          <p><img src="img/icon-location.svg" alt="" width="24" height="24"><span>USA — Washington DC</span></p>
+          <p><img src="img/icon-phone.svg" alt="" width="24" height="24"><a href="tel:+123456789">1234-56789</a></p>
+          <p><img src="img/icon-mail.svg" alt="" width="24" height="24"><a href="mailto:fitmakerrr@gmail.com">Fitmakerrr@Gmail.com</a></p>
+        </address>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var burger = document.getElementById('burger');
+      document.querySelectorAll('.nav a').forEach(function (a) {
+        a.addEventListener('click', function () { burger.checked = false; });
+      });
+      document.querySelectorAll('.controls[data-target]').forEach(function (c) {
+        var list = document.getElementById(c.dataset.target);
+        c.querySelectorAll('[data-dir]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var step = list.firstElementChild ? list.firstElementChild.offsetWidth + 16 : 240;
+            list.scrollBy({ left: step * Number(b.dataset.dir), behavior: 'smooth' });
+          });
+        });
+      });
+      var tg = document.querySelectorAll('.toggle button');
+      tg.forEach(function (b) {
+        b.addEventListener('click', function () {
+          tg.forEach(function (x) { x.classList.toggle('is-on', x === b); x.setAttribute('aria-pressed', x === b); });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
